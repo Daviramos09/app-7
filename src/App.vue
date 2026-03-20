@@ -5,9 +5,9 @@ const novaDesc = ref('');
 let posicao = ref(-1);
 let filtro = ref('');
 let tarefas = ref([
-  { id: 1, desc: 'Estudar VueJS', status: 'pendente' },
-  { id: 2, desc: 'Fazer todo-list', status: 'pendente' },
-  { id: 3, desc: 'Deploy contador Vue', status: 'concluida' }
+  { id: 1, desc: 'Estudar Vue', status: 'pendente' },
+  { id: 2, desc: 'Fazer trabalho de portugues', status: 'pendente' },
+  { id: 3, desc: 'prova de fisica', status: 'concluida' }
 ])
 
 let pendentes = computed(() => {
